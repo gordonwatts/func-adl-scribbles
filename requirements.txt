@@ -1,0 +1,4 @@
+func-adl-servicex-xaodr25
+matplotlib
+awkward
+jupyterlab
